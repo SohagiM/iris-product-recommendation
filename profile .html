@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Profile | iris.</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">iris<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="recommendations.html">For You</a>
+            <a href="index.html#categories">Categories</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <a href="wishlist.html" class="nav-icon" title="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+            <a href="cart.html" class="nav-icon" title="Cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <a href="profile.html" class="nav-icon active" title="Profile">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- PROFILE HERO -->
+    <section class="profile-hero">
+
+        <span class="hero-tag">YOUR PERSONAL SPACE</span>
+
+        <h1>My Account</h1>
+
+        <p>Manage your profile and explore your favourites.</p>
+
+    </section>
+
+
+    <!-- PROFILE CONTAINER -->
+    <main class="profile-container">
+
+        <!-- PROFILE INFORMATION -->
+        <section class="profile-card">
+
+            <div class="profile-avatar">
+                <i class="fa-regular fa-user"></i>
+            </div>
+
+            <div class="profile-information">
+
+                <span class="section-tag">WELCOME TO IRIS</span>
+
+                <h2 id="profileName">Guest User</h2>
+
+                <p id="profileEmail">guest@example.com</p>
+
+                <button class="edit-profile-btn" id="editProfileBtn">
+                    <i class="fa-regular fa-pen-to-square"></i>
+                    Edit Profile
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACCOUNT OPTIONS -->
+        <section class="account-section">
+
+            <div class="section-heading">
+                <span class="section-tag">YOUR ACCOUNT</span>
+                <h2>Quick Access</h2>
+            </div>
+
+            <div class="account-grid">
+
+                <a href="wishlist.html" class="account-option">
+
+                    <i class="fa-regular fa-heart"></i>
+
+                    <h3>My Wishlist</h3>
+
+                    <p>Explore your saved products.</p>
+
+                </a>
+
+
+                <a href="cart.html" class="account-option">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                    <h3>My Cart</h3>
+
+                    <p>Check your shopping cart.</p>
+
+                </a>
+
+
+                <a href="recommendations.html" class="account-option">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    <h3>For You</h3>
+
+                    <p>Discover recommended products.</p>
+
+                </a>
+
+
+                <a href="recommendations.html#recentlyViewed" class="account-option">
+                    
+
+                    <i class="fa-regular fa-clock"></i>
+
+                    <h3>Recently Viewed</h3>
+
+                    <p>Explore products you viewed.</p>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOGOUT -->
+        <section class="logout-section">
+
+            <div>
+                <h3>Sign out</h3>
+                <p>Leave your iris account.</p>
+            </div>
+
+            <button class="logout-btn" id="logoutBtn">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Logout
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="index.html" class="logo">iris<span>.</span></a>
+
+        <p>Discover more. Find your favourites.</p>
+
+        <p class="copyright">
+            © 2026 iris. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="profile.js"></script>
+
+</body>
+</html>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const recentlyViewedLink = document.querySelector(
+        'a[href="recommendations.html#recentlyViewed"]'
+    );
+
+    if (recentlyViewedLink) {
+        recentlyViewedLink.addEventListener("click", function (event) {
+            event.preventDefault();
+
+            window.location.href =
+                "recommendations.html#recentlyViewed";
+        });
+    }
+
+});

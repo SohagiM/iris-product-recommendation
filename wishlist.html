@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist | iris</title>
+     <link rel="stylesheet" href="wishlist.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">iris<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+        </div>
+
+        <div class="nav-actions">
+             <a href="cart.html" class="icon-link" aria-label="Cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+             </a>             
+
+            <a href="#" class="icon-link" aria-label="Profile">
+                <i class="fa-regular fa-user"></i>
+            </a>
+        </div>
+    </nav>
+
+    <main class="wishlist-container">
+        <div class="page-heading">
+            <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
+            <h1>My Wishlist</h1>
+            <p>Your favourite finds, all in one place.</p>
+        </div>
+
+        <p id="wishlistCount" class="wishlist-count"></p>
+
+        <div id="wishlistGrid" class="wishlist-grid"></div>
+
+        <div id="emptyWishlist" class="empty-wishlist" hidden>
+            <div class="empty-icon">♡</div>
+            <h2>Your wishlist is empty</h2>
+            <p>Save the products you love and find them here.</p>
+            <a href="products.html" class="shop-button">
+                Explore Products ↗
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 iris. Discover your next favourite.</p>
+    </footer>
+
+    <script src="wishlist.js"></script>
+</body>
+</html>

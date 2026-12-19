@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cart | iris</title>
+    <link rel="stylesheet" href="cart.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">iris<span>.</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="wishlist.html">Wishlist</a>
+        </div>
+        <div class="nav-actions">
+             <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+             </a>             
+
+            <a href="#" class="icon-link" aria-label="Profile">
+                <i class="fa-regular fa-user"></i>
+            </a>
+        </div>
+    </nav>
+
+    <main class="cart-container">
+
+        <div class="page-heading">
+            <span class="eyebrow">YOUR SELECTED FINDS</span>
+            <h1>My Shopping Cart</h1>
+            <p>Review your favourite picks before you continue.</p>
+        </div>
+
+        <div class="cart-layout" id="cartLayout">
+
+            <section>
+                <p id="cartCount" class="cart-count"></p>
+                <div id="cartItems" class="cart-items"></div>
+
+                <div id="emptyCart" class="empty-cart" hidden>
+                    <div class="empty-icon">♡</div>
+                    <h2>Your cart is empty</h2>
+                    <p>Looks like you haven't added anything yet.</p>
+                    <a href="products.html" class="shop-button">
+                        Explore Products ↗
+                    </a>
+                </div>
+            </section>
+
+            <aside class="cart-summary" id="cartSummary">
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">₹0</span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Delivery</span>
+                    <span>Not applicable</span>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="cartTotal">₹0</span>
+                </div>
+
+                <button class="checkout-button" id="checkoutButton">
+                    Continue
+                </button>
+
+                <a href="products.html" class="continue-shopping">
+                    ← Continue Shopping
+                </a>
+                </p>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 iris. Discover your next favourite.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+</body>
+</html>

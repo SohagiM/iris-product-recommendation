@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IRIS | Discover Your Favorites</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!--navbar-->
+    <header class="navbar">
+
+        <a href="#" class="logo">iris<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#trending">Trending</a>
+            <a href="#recommended">For You</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="searchInput"
+                placeholder="Search products...">
+            </div>
+
+            <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+            </a>
+
+             <a href="cart.html" class="icon-link" aria-label="Cart">
+                <i class="fa-solid fa-cart-shopping"></i>
+             </a>             
+
+            <a href="profile .html" class="icon-link" aria-label="Profile">
+                <i class="fa-regular fa-user"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+   <section class="hero-slideshow" id="home">
+
+    <div class="hero-background" id="heroBackground"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <span class="hero-tag" id="heroTag">THE NOVA EDIT</span>
+
+        <h1 id="heroTitle">
+            Discover your<br>next favourite.
+        </h1>
+
+        <p id="heroDescription">
+            Explore products picked to match your style,
+            interests and everyday needs.
+        </p>
+
+        <a href="products.html" class="hero-button">
+            Explore collection <span>↗</span>
+        </a>
+
+        <div class="hero-categories">
+            <button class="category-tab active" data-slide="0">Fashion</button>
+            <button class="category-tab" data-slide="1">Electronics</button>
+            <button class="category-tab" data-slide="2">Beauty</button>
+            <button class="category-tab" data-slide="3">Home & Living</button>
+            <button class="category-tab" data-slide="4">Books</button>
+        </div>
+    </div>
+
+    <div class="hero-controls">
+        <button id="prevSlide" aria-label="Previous slide">←</button>
+        <span id="slideCounter">01 / 05</span>
+        <button id="nextSlide" aria-label="Next slide">→</button>
+    </div>
+
+    <div class="hero-progress" id="heroProgress"></div>
+
+</section>
+
+
+    <!-- CATEGORY SECTION -->
+  
+<section class="section" id="categories">
+
+    <div class="section-heading">
+        <div>
+            <span class="eyebrow">EXPLORE OUR COLLECTION</span>
+            <h2>Shop by category</h2>
+        </div>
+
+        <a href="products.html" class="view-all">View all →</a>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="products.html?category=Fashion" class="category-card">
+            <div class="category-icon pink">
+                <i class="fa-solid fa-shirt"></i>
+            </div>
+            <h3>Fashion</h3>
+            <p>Style your everyday</p>
+        </a>
+
+        <a href="products.html?category=Electronics" class="category-card">
+            <div class="category-icon lavender">
+                <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h3>Electronics</h3>
+            <p>Tech made simple</p>
+        </a>
+
+        <a href="products.html?category=Beauty%20%26%20Cosmetics" class="category-card">
+            <div class="category-icon peach">
+                <i class="fa-solid fa-spa"></i>
+            </div>
+            <h3>Beauty & Cosmetics</h3>
+            <p>Little self-care moments</p>
+        </a>
+
+        <a href="products.html?category=Home%20%26%20Kitchen" class="category-card">
+            <div class="category-icon green">
+                <i class="fa-solid fa-couch"></i>
+            </div>
+            <h3>Home & Kitchen</h3>
+            <p>Make it your space</p>
+        </a>
+
+        <a href="products.html?category=Books%20%26%20Stationery" class="category-card">
+            <div class="category-icon blue">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+            <h3>Books & Stationery</h3>
+            <p>Stories worth reading</p>
+        </a>
+
+    </div>
+
+</section>
+
+
+
+    <!-- TRENDING PRODUCTS -->
+    <section class="section products-section" id="trending">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">HANDPICKED FOR YOU</span>
+                <h2>Trending right now</h2>
+            </div>
+
+            <a href="#trending" class="view-all">Explore more →</a>
+        </div>
+
+        <div class="product-grid" id="trendingProducts">
+
+        </div>
+
+    </section>
+
+
+    <!-- RECOMMENDATION SECTION -->
+    <section class="recommendation-section" id="recommended">
+
+        <div class="recommendation-heading">
+
+            <div>
+                <span class="eyebrow">POWERED BY MACHINE LEARNING</span>
+                <h2>Made for your taste.</h2>
+                <p>
+                    Discover products selected based on your interests.
+                </p>
+            </div>
+
+            <div class="ai-icon">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+
+        </div>
+
+        <div class="product-grid" id="recommendedProducts">
+
+            <!-- Recommendation products generated using JavaScript -->
+
+        </div>
+
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <span class="eyebrow">STAY IN THE LOOP</span>
+
+        <h2>A little something for your inbox.</h2>
+
+        <p>Discover new arrivals, trends and more.</p>
+
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email">
+            <button type="button">Subscribe</button>
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="#" class="logo">iris<span>.</span></a>
+
+        <p>Discover more. Shop smarter.</p>
+
+        <div class="social-icons">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-pinterest"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+
+        <p class="copyright">
+            © 2026 iris. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
