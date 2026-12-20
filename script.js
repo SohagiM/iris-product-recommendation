@@ -396,3 +396,28 @@ document.getElementById("prevSlide").addEventListener("click", () => {
 // Start the slideshow
 showSlide(0);
 startSlideshow();
+const newsletterEmail = document.getElementById("newsletterEmail");
+const subscribeBtn = document.getElementById("subscribeBtn");
+
+if (newsletterEmail && subscribeBtn) {
+
+    subscribeBtn.addEventListener("click", function () {
+
+        const email = newsletterEmail.value.trim();
+
+        if (email === "") {
+            alert("Please enter your email address.");
+            return;
+        }
+
+        if (!newsletterEmail.checkValidity()) {
+            alert("Please enter a valid email address.");
+            return;
+        }
+
+        alert("Thank you for subscribing to iris!");
+
+        newsletterEmail.value = "";
+
+    });
+}
